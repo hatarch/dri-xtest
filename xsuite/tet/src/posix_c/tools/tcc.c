@@ -1243,6 +1243,7 @@ int throw_away;
  * Returns:
  * pointer to 'leafname' of the string
  */
+#ifndef __linux__
 char *basename(path)
 char *path;
 {
@@ -1258,6 +1259,7 @@ char *path;
     else
         return(path);
 }
+#endif
 
 
 /*

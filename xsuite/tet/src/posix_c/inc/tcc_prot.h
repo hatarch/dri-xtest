@@ -162,7 +162,9 @@ extern    void      tool_sig_hdlr(int);
 extern    void      exec_sig_hdlr(int);
 extern    void      siginthdlr(int);
 extern    void      sighdlr(int);
+#ifndef __linux__
 extern    char *    basename(char *);
+#endif
 extern    void      show_synopsis();
 extern    void      default_cfg_file(char **, char *, char *, char *);
 extern    void      tet_shutdown();
