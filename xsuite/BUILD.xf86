@@ -1,0 +1,8 @@
+# From the xsuite directory, execute the following commands:
+xmkmf
+TET_ROOT=`pwd`
+R=$TET_ROOT
+X=$R/xtest
+L=$X/lib
+make TET_ROOT=$R TETBASE=$R/tet XTESTBIN=$X/bin XTESTINCDIR=$X/include \
+ XTESTLIB=$L/libxtest.a XSTLIB=$L/libXst.a XTESTFONTDIR=$X/fonts/install
