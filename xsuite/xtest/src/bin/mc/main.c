@@ -60,7 +60,7 @@ char	*Filename;
 
 char	*OutFile;	/* Output file name */
 
-FILE	*FpSource = stdin;
+FILE	*FpSource;
 
 int 	aflag;
 int 	dflag;
@@ -126,6 +126,8 @@ char	*cp;
 struct	cmdinfo	*cip;
 extern	int 	optind;
 extern	char	*optarg;
+
+	FpSource = stdin;
 
 newcmd:
 	cp = strrchr(argv[0], '/');
