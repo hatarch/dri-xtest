@@ -649,6 +649,11 @@ all
 	/tset/XPROTO/unmpwdw/Test{all}
 	/tset/XPROTO/unnstllclr/Test{all}
 	/tset/XPROTO/wrppntr/Test{all}
+#
+#		XFree86 additions section
+#
+	/tset/XFree86/drwln/drwln{all}
+	/tset/XFree86/fllrctngl/fllrctngl{all}
 
 allExt
 #	

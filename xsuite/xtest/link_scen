@@ -17,6 +17,7 @@ linkbuild
 	/tset/CH09/all
 	/tset/CH10/all
 	/tset/XPROTO/all
+	/tset/XFree86/all
 
 linkbuildExt
 	/tset/Xi/all
@@ -670,6 +671,12 @@ linkexec
 	/tset/XPROTO/unmpwdw/unmpwdw{all}
 	/tset/XPROTO/unnstllclr/unnstllclr{all}
 	/tset/XPROTO/wrppntr/wrppntr{all}
+#
+#		XFree86 additions section
+#
+	/tset/XFree86/drwln/drwln{all}
+	/tset/XFree86/fllrctngl/fllrctngl{all}
+
 
 linkexecExt
 #	
