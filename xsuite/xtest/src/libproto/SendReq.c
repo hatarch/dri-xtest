@@ -732,6 +732,11 @@ int pollreq;
 			Abort();
 		}
 
+		if (Get_Test_Type(client) != TOO_LONG)
+		{
+		    bytes_out += ((dst_width - src_width) * 
+				  ((xPutImageReq *)rp)->height);
+		}
 		send1(client,(long) ((xPutImageReq *)rp)->reqType);
 		send1(client,(long) ((xPutImageReq *)rp)->format);
 		send2(client,(short) (bytes_out >> 2));
